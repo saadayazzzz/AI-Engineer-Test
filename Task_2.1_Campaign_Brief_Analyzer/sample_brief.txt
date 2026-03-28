@@ -1,0 +1,28 @@
+Campaign Title: "Vanguard Launch"
+Brand: NexaTech Edge Electronics
+
+Background:
+NexaTech is entering the premium smart home market with the "Vanguard," a new, state-of-the-art AI-powered smart security hub. While we have typically focused on budget-friendly consumer electronics, the Vanguard is priced at $499 and targets an affluent demographic that prioritizes security, privacy, and seamless integration into modern home aesthetics. The market is currently dominated by major players like Google and Amazon, but independent market research reveals a growing segment of consumers who distrust large corporations with their private data. Vanguard processes 90% of its AI threat intelligence locally, offering a unique "privacy-first" alternative.
+
+Campaign Objective:
+We need to generate 20,000 pre-orders over a 60-day launch window. Crucially, we must establish NexaTech as a trustworthy, high-end player in the smart home space, shaking off our previous "budget brand" reputation.
+
+Target Audience:
+Our primary focus is on tech-savvy homeowners aged 35-55 with an annual household income exceeding $150,000. They are security-conscious, value data privacy, and have disposable income to invest in premium home upgrades. They read publications like Wired and WSJ, and they typically adopt new tech only when it promises clear lifestyle enhancements or peace of mind, not just for novelty's sake.
+
+Mandatory Inclusions:
+- Highlight the "Local AI Processing" feature as the core differentiator for data privacy.
+- Emphasize the sleek, awards-nominated minimalist design that blends into high-end decor.
+- The tone must be sophisticated, authoritative, and deeply reassuring. Under no circumstances should we use fear-mongering tactics regarding home break-ins; focus instead on peace of mind and control.
+
+Deliverables Needed From Agency:
+- A hero video (60s) for YouTube TrueView and connected TV platforms.
+- A series of 5 statics for LinkedIn and high-end lifestyle programmatic display networks.
+- 3 Email nurture sequences for our existing premium-tier subscribers.
+
+Constraints & Watches:
+- Do not mention our previous budget lines (e.g., the "Echo-Lite").
+- Ensure all claims about "AI Threat Intelligence" are legally compliant and do not promise 100% impenetrability.
+- Our supply chain for the Vanguard's aluminum casing is tight; we cannot afford to push shipping dates in our copy. All messaging must reflect a "Reserve Yours" scarcity approach rather than immediate availability.
+
+Budget: $1.2 Million total media spend.

@@ -1,0 +1,97 @@
+[
+    {
+        "filename": "1_sneakers.png",
+        "alt_text": "A person in tight black leggings is running on a dark track at night. They are wearing bright neon yellow and orange sneakers with blue accents. The atmosphere is illuminated by bright floodlights, suggesting an active evening setting.",
+        "tags": [
+            "sneakers",
+            "running",
+            "fitness",
+            "athletic wear",
+            "nighttime"
+        ],
+        "brand_safety_score": 9,
+        "use_cases": [
+            "Social media advertisements promoting running gear",
+            "Billboards for athletic shoe brands",
+            "Fitness app promotional materials",
+            "Email newsletters for active lifestyle products"
+        ]
+    },
+    {
+        "filename": "2_smoothie.png",
+        "alt_text": "A vibrant green smoothie served in a clear glass, garnished with fresh mint leaves and a slice of banana on a stainless steel straw. The drink is placed on a decorative coaster on a wooden table, with bowls of blueberries and sliced kiwis in the background, illuminated by warm, natural light.",
+        "tags": [
+            "smoothie",
+            "green",
+            "healthy",
+            "refreshing",
+            "fresh ingredients",
+            "nature",
+            "organic",
+            "wellness"
+        ],
+        "brand_safety_score": 9,
+        "use_cases": [
+            "health and wellness campaigns",
+            "smoothie product promotions",
+            "social media advertisements for healthy eating",
+            "menu displays for cafes and restaurants"
+        ]
+    },
+    {
+        "filename": "3_perfume.png",
+        "alt_text": "A close-up image of a sophisticated perfume bottle named 'Nocturne' positioned on a reflective black surface. The bottle has a modern geometric design and features a metallic cap. The backdrop is decorated with vibrant neon lights in blue and pink hues, creating a stylish and trendy atmosphere that emphasizes luxury.",
+        "tags": [
+            "perfume",
+            "fragrance",
+            "luxury",
+            "nocturne",
+            "modern",
+            "neon lights",
+            "advertising"
+        ],
+        "brand_safety_score": 9,
+        "use_cases": [
+            "social media advertising for luxury brands",
+            "online fragrance store promotions",
+            "billboard advertisements in urban areas",
+            "magazine ads focused on beauty and lifestyle"
+        ]
+    },
+    {
+        "filename": "4_smartwatch.png",
+        "alt_text": "A sleek smartwatch with a dark reflective screen and a rugged strap is displayed on a dark background. The watch has a metallic bezel, giving it a modern and sophisticated look. Its glossy surface reflects light subtly, and the strap appears durable yet comfortable.",
+        "tags": [
+            "smartwatch",
+            "technology",
+            "gadgets",
+            "fashion",
+            "wearable tech"
+        ],
+        "brand_safety_score": 9,
+        "use_cases": [
+            "social media advertising",
+            "online tech product launches",
+            "lifestyle and fitness marketing campaigns",
+            "holiday gift promotions"
+        ]
+    },
+    {
+        "filename": "5_leather_bag.png",
+        "alt_text": "A stylish brown leather bag is placed on a wooden table in a cozy room. The bag is spacious and features a front pocket and dual handles, showcasing a sleek and polished design. In the background, soft furnishings and a warm color palette create an inviting atmosphere.",
+        "tags": [
+            "leather bag",
+            "fashion",
+            "accessory",
+            "stylish",
+            "interior"
+        ],
+        "brand_safety_score": 9,
+        "use_cases": [
+            "Social media advertising focused on fashion accessories",
+            "Email marketing promoting luxury travel essentials",
+            "Website banners for online retail of bags",
+            "Print ads in lifestyle magazines"
+        ]
+    }
+]
